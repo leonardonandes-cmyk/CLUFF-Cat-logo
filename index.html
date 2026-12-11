@@ -905,12 +905,12 @@ async function montar(){
   }
 
   const menuSale = sale.length ? `<a class="menu-sale" href="#ofertas">SALE</a>` : "";
-  // SALE vem PRIMEIRO no catálogo (logo depois da capa)
+  // SALE logo depois das Campanhas
   const htmlSale=htmlFaixa+secaoHTML("ofertas","Seleção · por tempo limitado","",
     "Peças selecionadas com condição especial — enquanto durar o estoque.",sale,"ofertas");
 
   $("#menu").innerHTML=menuSale+menuCamp+menu;
-  $("#conteudo").innerHTML=htmlSale+htmlCamp+html;
+  $("#conteudo").innerHTML=htmlCamp+htmlSale+html;
   ativar();
 }
 
